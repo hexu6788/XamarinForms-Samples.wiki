@@ -9,6 +9,8 @@
 
 
    * [Button(按钮)](https://github.com/hexu6788/XamarinForms-Samples/wiki/Button-Android "按钮")
+   * [BoxView(盒子视图)](https://github.com/hexu6788/XamarinForms-Samples/wiki/BoxView-Android "盒子视图")
+   * [Label(文本)](https://github.com/hexu6788/XamarinForms-Samples/wiki/Label-Android "文本")
    * [Image(图片)](https://github.com/hexu6788/XamarinForms-Samples/wiki/Image-Android "图片")
 * 高级
    * [轮播图1](https://github.com/hexu6788/XamarinForms-Samples/wiki/%E8%BD%AE%E6%92%AD%E5%9B%BE1-Android "轮播图1")
