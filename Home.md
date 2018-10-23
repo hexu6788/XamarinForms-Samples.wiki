@@ -9,6 +9,7 @@
 
 
    * [Button(按钮)](https://github.com/hexu6788/XamarinForms-Samples/wiki/Button-Android "按钮")
+   * [Entry(输入框)](https://github.com/hexu6788/XamarinForms-Samples/wiki/Entry-%E7%A4%BA%E4%BE%8B/_edit "输入框")
    * [BoxView(盒子视图)](https://github.com/hexu6788/XamarinForms-Samples/wiki/BoxView-Android "盒子视图")
    * [Label(文本)](https://github.com/hexu6788/XamarinForms-Samples/wiki/Label-Android "文本")
    * [Image(图片)](https://github.com/hexu6788/XamarinForms-Samples/wiki/Image-Android "图片")
